@@ -1,1 +1,1 @@
-Hello world, this is a testrepo wiki pages.
+![](wiki/backgrounds/numbers.png)Hello world, this is a testrepo wiki pages.
